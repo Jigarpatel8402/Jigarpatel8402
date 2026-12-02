@@ -6,6 +6,6 @@
 
 💞️ I'm looking to collaborate on **robotics, autonomous systems, and embedded systems projects**.
 
-📫 How to reach me: [jigarpatel1020@gmail.com](mailto:jigarpatel1020@gmail.com)
+📫 How to reach me: [jigarpatel1020@gmail.com](mailto:jigarp1020@gmail.com)
 
 ⚡ Fun fact: I enjoy turning engineering ideas into working systems and learning by building, experimenting, and breaking things (sometimes intentionally!).
